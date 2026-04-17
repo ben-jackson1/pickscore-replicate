@@ -1,0 +1,7 @@
+build:
+  sdk_version: "0.18.0"
+  gpu: true
+  python_version: "3.11"
+  python_requirements: requirements.txt
+
+predict: "predictor.py:Predictor"
